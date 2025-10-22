@@ -1,6 +1,6 @@
 import {io} from 'socket.io-client'
 
-const socketio = io('http://localhost:4500');
+const socketio = io('https://simple-chat-app-febs.onrender.com/');
     
 
 export default socketio;
